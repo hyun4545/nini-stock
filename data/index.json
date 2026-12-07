@@ -7,7 +7,7 @@
    "type": "stock",
    "last_close": 28.3,
    "last_date": "2026-12-04",
-   "updated_at": "2026-12-05T18:19+08:00",
+   "updated_at": "2026-12-08T04:41+08:00",
    "overall_verdict": "沒有任何模型通過驗證",
    "any_reliable": false,
    "synthetic": false
@@ -19,7 +19,7 @@
    "type": "stock",
    "last_close": 48.1,
    "last_date": "2026-12-04",
-   "updated_at": "2026-12-05T18:19+08:00",
+   "updated_at": "2026-12-08T04:41+08:00",
    "overall_verdict": "沒有任何模型通過驗證",
    "any_reliable": false,
    "synthetic": false
@@ -31,7 +31,7 @@
    "type": "stock",
    "last_close": 21.15,
    "last_date": "2026-12-04",
-   "updated_at": "2026-12-05T18:20+08:00",
+   "updated_at": "2026-12-08T04:41+08:00",
    "overall_verdict": "沒有任何模型通過驗證",
    "any_reliable": false,
    "synthetic": false
@@ -43,7 +43,7 @@
    "type": "stock",
    "last_close": 201.0,
    "last_date": "2026-12-04",
-   "updated_at": "2026-12-05T18:20+08:00",
+   "updated_at": "2026-12-08T04:41+08:00",
    "overall_verdict": "沒有任何模型通過驗證",
    "any_reliable": false,
    "synthetic": false
@@ -55,7 +55,7 @@
    "type": "stock",
    "last_close": 151.5,
    "last_date": "2026-12-04",
-   "updated_at": "2026-12-05T18:20+08:00",
+   "updated_at": "2026-12-08T04:42+08:00",
    "overall_verdict": "沒有任何模型通過驗證",
    "any_reliable": false,
    "synthetic": false
@@ -67,7 +67,7 @@
    "type": "stock",
    "last_close": 148.5,
    "last_date": "2026-12-04",
-   "updated_at": "2026-12-05T18:21+08:00",
+   "updated_at": "2026-12-08T04:42+08:00",
    "overall_verdict": "沒有任何模型通過驗證",
    "any_reliable": false,
    "synthetic": false
@@ -79,7 +79,7 @@
    "type": "stock",
    "last_close": 26.4,
    "last_date": "2026-12-04",
-   "updated_at": "2026-12-05T18:21+08:00",
+   "updated_at": "2026-12-08T04:42+08:00",
    "overall_verdict": "沒有任何模型通過驗證",
    "any_reliable": false,
    "synthetic": false
@@ -91,7 +91,7 @@
    "type": "stock",
    "last_close": 1550.0,
    "last_date": "2026-12-04",
-   "updated_at": "2026-12-05T18:21+08:00",
+   "updated_at": "2026-12-08T04:42+08:00",
    "overall_verdict": "沒有任何模型通過驗證",
    "any_reliable": false,
    "synthetic": false
@@ -103,7 +103,7 @@
    "type": "stock",
    "last_close": 24.55,
    "last_date": "2026-12-04",
-   "updated_at": "2026-12-05T18:21+08:00",
+   "updated_at": "2026-12-08T04:43+08:00",
    "overall_verdict": "部分模型通過驗證：Gradient Boosting",
    "any_reliable": true,
    "synthetic": false
@@ -115,7 +115,7 @@
    "type": "stock",
    "last_close": 17.4,
    "last_date": "2026-12-04",
-   "updated_at": "2026-12-05T18:22+08:00",
+   "updated_at": "2026-12-08T04:43+08:00",
    "overall_verdict": "沒有任何模型通過驗證",
    "any_reliable": false,
    "synthetic": false
@@ -127,7 +127,7 @@
    "type": "stock",
    "last_close": 2855.0,
    "last_date": "2026-12-04",
-   "updated_at": "2026-12-05T18:22+08:00",
+   "updated_at": "2026-12-08T04:43+08:00",
    "overall_verdict": "沒有任何模型通過驗證",
    "any_reliable": false,
    "synthetic": false
@@ -139,7 +139,7 @@
    "type": "stock",
    "last_close": 29.0,
    "last_date": "2026-12-04",
-   "updated_at": "2026-12-05T18:22+08:00",
+   "updated_at": "2026-12-08T04:43+08:00",
    "overall_verdict": "沒有任何模型通過驗證",
    "any_reliable": false,
    "synthetic": false
@@ -151,7 +151,7 @@
    "type": "stock",
    "last_close": 2260.0,
    "last_date": "2026-12-04",
-   "updated_at": "2026-12-05T18:22+08:00",
+   "updated_at": "2026-12-08T04:44+08:00",
    "overall_verdict": "沒有任何模型通過驗證",
    "any_reliable": false,
    "synthetic": false
@@ -163,7 +163,7 @@
    "type": "stock",
    "last_close": 19.8,
    "last_date": "2026-12-04",
-   "updated_at": "2026-12-05T18:22+08:00",
+   "updated_at": "2026-12-08T04:44+08:00",
    "overall_verdict": "沒有任何模型通過驗證",
    "any_reliable": false,
    "synthetic": false
@@ -175,7 +175,7 @@
    "type": "stock",
    "last_close": 50.5,
    "last_date": "2026-12-04",
-   "updated_at": "2026-12-05T18:23+08:00",
+   "updated_at": "2026-12-08T04:44+08:00",
    "overall_verdict": "沒有任何模型通過驗證",
    "any_reliable": false,
    "synthetic": false
@@ -187,7 +187,7 @@
    "type": "stock",
    "last_close": 358.5,
    "last_date": "2026-12-04",
-   "updated_at": "2026-12-05T18:23+08:00",
+   "updated_at": "2026-12-08T04:44+08:00",
    "overall_verdict": "部分模型通過驗證：Ridge",
    "any_reliable": true,
    "synthetic": false
@@ -199,7 +199,7 @@
    "type": "stock",
    "last_close": 13.7,
    "last_date": "2026-12-04",
-   "updated_at": "2026-12-05T18:23+08:00",
+   "updated_at": "2026-12-08T04:44+08:00",
    "overall_verdict": "沒有任何模型通過驗證",
    "any_reliable": false,
    "synthetic": false
@@ -211,7 +211,7 @@
    "type": "stock",
    "last_close": 91.5,
    "last_date": "2026-12-04",
-   "updated_at": "2026-12-05T18:23+08:00",
+   "updated_at": "2026-12-08T04:45+08:00",
    "overall_verdict": "部分模型通過驗證：Ridge",
    "any_reliable": true,
    "synthetic": false
@@ -223,7 +223,7 @@
    "type": "stock",
    "last_close": 218.0,
    "last_date": "2026-12-04",
-   "updated_at": "2026-12-05T18:24+08:00",
+   "updated_at": "2026-12-08T04:45+08:00",
    "overall_verdict": "部分模型通過驗證：Ridge",
    "any_reliable": true,
    "synthetic": false
@@ -235,7 +235,7 @@
    "type": "stock",
    "last_close": 788.0,
    "last_date": "2026-12-04",
-   "updated_at": "2026-12-05T18:24+08:00",
+   "updated_at": "2026-12-08T04:45+08:00",
    "overall_verdict": "沒有任何模型通過驗證",
    "any_reliable": false,
    "synthetic": false
@@ -247,7 +247,7 @@
    "type": "stock",
    "last_close": 53.8,
    "last_date": "2026-12-04",
-   "updated_at": "2026-12-05T18:24+08:00",
+   "updated_at": "2026-12-08T04:45+08:00",
    "overall_verdict": "沒有任何模型通過驗證",
    "any_reliable": false,
    "synthetic": false
